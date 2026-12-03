@@ -1,0 +1,36 @@
+[design] de-colour and flavor curves vs their tables
+  GLOSS (Pop) max error vs target 60 Hz-14 kHz: 0.10 dB
+  SATIN (R&B) max error vs target 60 Hz-14 kHz: 0.12 dB
+  BOOTH (Rap) max error vs target 60 Hz-14 kHz: 0.51 dB
+  EMBER (Indie) max error vs target 60 Hz-14 kHz: 0.25 dB
+  PORCH (Folk) max error vs target 60 Hz-14 kHz: 0.13 dB
+  HALO  (Ambient) max error vs target 60 Hz-14 kHz: 0.70 dB
+  STAGE (Rock) max error vs target 60 Hz-14 kHz: 0.30 dB
+  RADIO (Lo-fi) max error vs target 60 Hz-14 kHz: 0.37 dB
+[engine] rendered impulse response == designed curve
+[flavors] each flavor is clearly different
+  closest pair: 3.79 dB max / 1.71 dB rms (level-matched curve difference, 80 Hz-12 kHz)
+  closest pair on the vocal test signal: 1.66 dB rms (1/3-octave bands)
+[controls] every knob moves the sound the right way, for every flavor
+  GLOSS drive THD: 0% -116.4 dB, 50% -29.6 dB, 100% -12.9 dB (level change 1.01 dB)
+  EMBER drive THD: 0% -37.5 dB, 50% -16.5 dB, 100% -9.9 dB (level change -0.33 dB)
+  RADIO drive THD: 0% -28.4 dB, 50% -22.5 dB, 100% -11.6 dB (level change 1.32 dB)
+  loudness spread across flavors: auto level ON 0.08 dB, OFF 1.35 dB
+  loudness spread across Air/Distance/Low cut with auto level: 0.12 dB (distance level offset excluded)
+[plosive] LF bursts get ducked, normal voice is left alone
+  thump energy below 80 Hz (after the first 5 ms): 50% -8.3 dB, 100% -11.8 dB; whole thump incl. onset -7.6 dB; clean voice change 0.00 dB
+[de-esser] sibilance down, vowels untouched
+  'sss' level: 50% -5.51 dB, 100% -12.67 dB; vowels change 0.05 dB
+[room tamer] decay tails shorter, the words themselves kept
+  tail level: 50% -3.05 dB, 100% -5.78 dB; words 0.07 dB
+[A/B] raw input, level-matched to the processed sound
+  A/B raw vs processed loudness: -0.41 dB (corr with raw 1.00000)
+[safety] ceiling, NaN/inf, denormals, latency, null, determinism
+  20 s of silence processed in 0.128 s (no denormal slowdown)
+[rates/blocks] same result at every block size; mono == stereo with L=R; all rates sane
+[smoothing] no clicks when any control jumps from one end to the other
+[cpu]
+  stereo 48 kHz, 256-sample blocks, all extras on: 0.91% of one core (10 s in 0.091 s)
+  worst case (always crossfading flavors): 1.19% of one core
+
+engine tests: 530 passed, 0 failed

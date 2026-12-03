@@ -1,0 +1,14 @@
+/build/
+/build-*/
+/JUCE
+/JUCE/
+.DS_Store
+*.user
+CMakeUserPresets.json
+.cache/
+/default.png
+/demo-src/
+/diag/demo/
+/release/
+*.wav
+*.mp3

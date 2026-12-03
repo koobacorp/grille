@@ -1,0 +1,27 @@
+  using vocal /workspace/micemu/demo-src/vocal16s.wav (16.0 s)
+[params]
+[buses/latency]
+[state]
+[null/bypass]
+[plugin] every parameter changes the audio through the processor
+[plugin] rates x block sizes x mono/stereo, variable host blocks, re-prepare
+[editor] every control drives its parameter; resize; screenshots
+  screenshot /workspace/micemu/build-linux/shots/grille-default.png 980x620
+  screenshot /workspace/micemu/build-linux/shots/grille-flavor-1-GLOSS.png 980x620
+  screenshot /workspace/micemu/build-linux/shots/grille-flavor-2-SATIN.png 980x620
+  screenshot /workspace/micemu/build-linux/shots/grille-flavor-3-BOOTH.png 980x620
+  screenshot /workspace/micemu/build-linux/shots/grille-flavor-4-EMBER.png 980x620
+  screenshot /workspace/micemu/build-linux/shots/grille-flavor-5-PORCH.png 980x620
+  screenshot /workspace/micemu/build-linux/shots/grille-flavor-6-HALO.png 980x620
+  screenshot /workspace/micemu/build-linux/shots/grille-flavor-7-STAGE.png 980x620
+  screenshot /workspace/micemu/build-linux/shots/grille-flavor-8-RADIO.png 980x620
+  screenshot /workspace/micemu/build-linux/shots/grille-ember-close-air-drive.png 980x620
+  screenshot /workspace/micemu/build-linux/shots/grille-scale-60.png 588x372
+  screenshot /workspace/micemu/build-linux/shots/grille-scale-150.png 1470x930
+[demo] back-to-back flavors on the vocal
+  order: RAW, GLOSS(+0.0 dB), SATIN(-0.1 dB), BOOTH(-0.1 dB), EMBER(-0.1 dB), PORCH(-0.1 dB), HALO(-0.1 dB), STAGE(+0.2 dB), RADIO(+0.2 dB)
+  at defaults on this vocal: plosive tamer acting (>1 dB) 0.4% of the time, de-esser 3.0%
+[cpu] through the processor
+  stereo 48 kHz / 256: 0.99% of one core
+
+plugin tests: 570 passed, 0 failed
